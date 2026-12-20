@@ -1,0 +1,46 @@
+name: 🐞 Signaler un bug
+description: Quelque chose ne marche pas comme prévu.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Ce qui se passe
+      description: Décris le problème, et ce que tu attendais à la place.
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Comment le reproduire
+      placeholder: |
+        1. Ouvrir…
+        2. Cliquer sur…
+        3. …
+  - type: input
+    id: version
+    attributes:
+      label: Version de Winflow
+      placeholder: "0.30.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Version de Windows
+      placeholder: "Windows 11 24H2"
+  - type: textarea
+    id: config
+    attributes:
+      label: Écrans et carte graphique
+      description: Nombre d'écrans, mise à l'échelle (100 %, 125 %…), carte graphique.
+  - type: textarea
+    id: journaux
+    attributes:
+      label: Journaux et captures
+      description: |
+        Glisse ici une capture d'écran ou une vidéo si possible.
+        Selon le problème, joins aussi un fichier de %APPDATA%\Winflow :
+        journal-plein-ecran.txt (plein écran), journal-fichiers.txt (Fichiers lent),
+        journal-notifications.txt (zone de notification).
+        Ne joins jamais discord.txt : il contient un secret.

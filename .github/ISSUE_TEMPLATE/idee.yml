@@ -1,0 +1,16 @@
+name: 💡 Proposer une idée
+description: Une fonctionnalité, un widget, une amélioration.
+labels: ["idée"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: L'idée
+      description: Ce que tu aimerais, et pourquoi.
+    validations:
+      required: true
+  - type: textarea
+    id: exemple
+    attributes:
+      label: Un exemple, une image
+      description: Une capture, un croquis, une autre appli qui le fait…

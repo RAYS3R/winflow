@@ -1,0 +1,26 @@
+Winflow — Licence d'utilisation (logiciel gratuit, code non public)
+
+Copyright (c) 2026 RAYS3R. Tous droits réservés.
+
+Winflow est un logiciel gratuit (« freeware »). Son code source n'est pas public.
+
+Vous pouvez gratuitement :
+  - télécharger, installer et utiliser Winflow sur vos ordinateurs, à titre personnel
+    ou professionnel ;
+  - partager le lien officiel de téléchargement (https://github.com/RAYS3R/winflow).
+
+Vous ne pouvez pas, sans l'accord écrit de l'auteur :
+  - vendre Winflow, ou le distribuer contre une contrepartie ;
+  - redistribuer Winflow modifié, ou ses fichiers séparément, ailleurs que par le lien officiel ;
+  - décompiler, désassembler ou chercher à retrouver le code source de Winflow, sauf dans
+    la mesure où la loi applicable l'autorise expressément ;
+  - retirer ou modifier les mentions de copyright.
+
+Winflow est fourni « tel quel », sans garantie d'aucune sorte. L'auteur ne pourra être tenu
+responsable d'aucun dommage lié à son utilisation. Winflow modifie temporairement l'affichage
+de Windows (barre des tâches, icônes du bureau) et le rend tel qu'il était quand il s'arrête ou
+quand on le désinstalle ; en cas de problème, le raccourci « Rendre la barre de Windows » du menu
+Démarrer remet tout en place.
+
+Winflow utilise des composants libres (notamment les bibliothèques « windows » de Microsoft et
+« serde_json »), chacun sous sa propre licence (MIT ou Apache 2.0).
